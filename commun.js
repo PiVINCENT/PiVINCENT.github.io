@@ -65,7 +65,7 @@ function lancerRecherche() {
   } else if (terme.trim() === '666') {
     window.location.href = '666.html';
   } else {
-    alert('Error : Impossible to search. Sorry Ive done this website with Claude. This button is just for aesthetic.\n\nFile RECHERCHE.DLL does not exist.\n\nPlease Install Internet Explorer 6');
+    alert('Error : Impossible to search. \n\nFile RECHERCHE.DLL does not exist.\n\nPlease Install Internet Explorer 6 \n\n This website was done in a few days using Claude Code in order to store my activities. This textbox serves as a credit.');
   }
 }
 
