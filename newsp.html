@@ -1,1 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>🌍​ Pierre VINCENT</title>
+</head>
 
+<body>
+  <script src="commun.js"></script>
+  <template id="contenu-page">
+
+    <!-- PAS de div#panneau-principal ici, juste le contenu -->
+
+      <div id="entete-page">
+        <h1>🔬 Research</h1>
+        <div class="fil-ariane">
+          <a href="index.html">Home</a> &nbsp;▶&nbsp; Research
+        </div>
+      </div>
+    
+     <div id="corps-research">
+
+
+        <!-- WORKING PAPERS -->
+        <div class="section-titre">📝 Forthcoming</div>
+
+        <div class="article">
+          <div class="article-header" onclick="toggleArticle(this)">
+            <div>
+              <div class="article-titre">Urban overheating and urban configuration: A general equilibrium approach</div>
+              <div style="margin-top:4px;">
+                <span class="statut-wp">Working Paper</span>
+              </div>
+            </div>
+            <div style="display:flex; align-items:center; gap:8px;">
+              <span class="article-annee">2026</span>
+              <span class="toggle-fleche">▼</span>
+            </div>
+          </div>
+          <div class="article-meta">
+            <span>✍️ Pierre VINCENT</span>
+            <span>📄 Working Paper</span>
+          </div>
+          <div class="article-body">
+            <div class="abstract-label">Abstract</div>
+            <div class="abstract-texte">
+              Urban heat is both a pressing environmental concern and an underexplored force shaping how cities grow and evolve. Yet little is known about the long-run consequences of rising temperatures within cities. This paper addresses this gap through two complementary analyses centered on Ho Chi Minh City, a Vietnamese megacity with strong exposure to urban heat. In the empirical part, I examine the reduced-form relationship between urban heat, measured by Land Surface Temperature (LST), and population growth across city wards. Using two original instrumental variables, namely the heat rejected by upwind air conditioning and historical LST, I find that a 1% increase in LST reduces population growth by 3.6%, providing direct evidence that urban heat affects ward attractiveness. Building on those results, I develop a quantitative urban model in which urban heat operates as an endogenous disamenity. Local heat is determined by the share of each ward covered by built-up and feeds back into household location choices through its effect on ward's amenities. I use the calibrated model to simulate counterfactual urban equilibrium and assess the long-run effects of urban policies. The results reveal two complementary effects: heat mitigation policies encourage densification in the city center, while heat intensification through climate change leads to the dispersion of residents across the province. Welfare analysis reveal that even substantial heat mitigation efforts are insufficient to offset the welfare losses induced by climate change.
+            </div>
+            <div class="article-liens">
+              <a href="https://pivincent.github.io/Urban_Heat_and_Urban_Configurations_a_General_Equilibrium_Approach.pdf" class="btn-lien">📄 PDF</a>
+              <a href="https://pivincent.github.io/SLD_URBAN_ECO_WORKSHOP_VP_2026.pdf" class="btn-lien">📊 Slides</a>
+            </div>
+          </div>
+        </div>
+
+  </template>
+
+  <script>
+    // C'est cette ligne qui déclenche l'injection du contenu dans le shell
+    chargerShell(
+      document.getElementById('contenu-page').innerHTML,
+      '🔬 Research — Pierre VINCENT',
+      'Research — Pierre VINCENT 2026',
+      'research.html'
+    );
+  </script>
+
+  
+</body>
+</html>
